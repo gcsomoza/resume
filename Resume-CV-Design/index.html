@@ -110,7 +110,7 @@
         <div class="title">
            <p class="bold">Career Profile</p>
          </div>
-        <p>Senior Web Developer with 12 years experience developing and implementing web applications.</p>
+        <p>Senior Web Developer with <span id="yearsExp"></span> years experience developing and implementing web applications.</p>
     </div>
     <div class="resume_item resume_work">
         <div class="title">
@@ -159,12 +159,19 @@
            <p class="bold">References</p>
          </div>
        <ul>
+         <li><div>Ghener Somoza - Senior Software Developer</div><div class="references__contact">Contact: +63 939 464 5223</div></li>
          <li><div>Marvin Laton - Senior Software Developer</div><div class="references__contact">Contact: +65 9048 2503</div></li>
-         <li><div>Marcelo Manicia - Project Manager</div><div class="references__contact">Contact: +63 995 556 6209</div></li>
       </ul>
     </div>
   </div>
 </div>
 
 </body>
+<script>
+  window.onload = function() {
+    let startYearOfExp = 2013;
+    let yearsExp = (new Date().getFullYear()) - startYearOfExp;
+    window.yearsExp.innerText = yearsExp;
+  }
+</script>
 </html>
