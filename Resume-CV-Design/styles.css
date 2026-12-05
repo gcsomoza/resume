@@ -114,8 +114,8 @@ body {
   position: relative;
 }
 
-.resume .icon i,
-.resume .resume_right .resume_hobby ul li i {
+.resume .icon img,
+.resume .resume_right .resume_hobby ul li img {
   position: absolute;
   top: 50%;
   left: 50%;
